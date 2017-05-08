@@ -3,4 +3,9 @@
 
 2. Stötte inte på många problem, lite jobbigt att placera alla saker rätt med hjälp av flexbox.
 
-3. Nästa gång ska jag göra klart min header och nav bar och fixa knapparna. 
+3. Nästa gång ska jag göra klart min header och nav bar och fixa knapparna.
+
+0. 2017-05-05
+1. Denna veckan har jag jobbat på main-delen av hemsidan och gjort klart min header.
+2. Stötte inte på några problem.
+3. Nästa gång ska jag fixa en on hover dropdown meny för min nav bar.
