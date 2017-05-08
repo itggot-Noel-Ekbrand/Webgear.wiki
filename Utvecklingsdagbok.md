@@ -9,3 +9,8 @@
 1. Denna veckan har jag jobbat på main-delen av hemsidan och gjort klart min header.
 2. Stötte inte på några problem.
 3. Nästa gång ska jag fixa en on hover dropdown meny för min nav bar.
+
+0. 2017-05-08
+1. Idag har jag fixat en hover down meny till alla olika komponenter i nav baren jag la också till en shade när man hovrade över menyn.
+2. Problem som jag stötte på var att jag glömde linka min javascript fil.
+3. Nästa gång ska jag göra en kundvagn som ska slida in och ersätta halva sidan.
