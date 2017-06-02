@@ -36,4 +36,3 @@
 2017-06-02
 1. Idag anpassade jag sidan för flera enheter, gjorde photoshopbild för index siten, knapp för processor genväg,  bugfixade
 2. Det var lite svårt att anpassa alla enheter då flera klasser var lika och strulade med flex-direction.
-3. - 
